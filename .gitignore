@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+config.yml
+Data/*
+.Renviron
+.Rproj.user
+KEY
